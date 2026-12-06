@@ -1,0 +1,9 @@
+# Moodle PHP Settings via Apache
+<IfModule mod_php.c>
+    php_flag zend.exception_ignore_args on
+    php_value max_input_vars 5000
+</IfModule>
+<IfModule php_module>
+    php_flag zend.exception_ignore_args on
+    php_value max_input_vars 5000
+</IfModule>
